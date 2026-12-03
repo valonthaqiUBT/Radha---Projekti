@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>radha. — Një radhë. Shumë mundësi.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <svg width="26" height="26" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#202820"></rect>
+          <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#D9A66B"></rect>
+          <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#202820"></rect>
+        </svg>
+        <span>radha.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigimi kryesor">
+        <a href="index.html" class="nav-link active">Kryefaqja</a>
+        <a href="explore.html" class="nav-link">Eksploro</a>
+        <a href="#si-funksionon" class="nav-link">Si funksionon</a>
+        <a href="#na-kontakto" class="nav-link">Na kontakto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="header-login-link">Hyr</a>
+        <a href="register.html" class="btn btn-primary">Regjistrohu</a>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Hap menynë">&#9776;</button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Menyja mobile">
+      <a href="index.html" class="mobile-nav-link active">Kryefaqja</a>
+      <a href="explore.html" class="mobile-nav-link">Eksploro</a>
+      <a href="#si-funksionon" class="mobile-nav-link">Si funksionon</a>
+      <a href="#na-kontakto" class="mobile-nav-link">Na kontakto</a>
+      <div class="mobile-nav-actions">
+        <a href="login.html" class="btn btn-secondary">Hyr</a>
+        <a href="register.html" class="btn btn-primary">Regjistrohu</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="hero">
+      <div class="container hero-row">
+        <div class="hero-content">
+          <p class="text-muted">Një radhë. Shumë mundësi.</p>
+          <h1 class="hero-title">Koha jote. Zgjedhja jote.</h1>
+          <p class="text-muted">Gjej shërbimin që të duhet dhe rezervo vendin tënd në pak sekonda.</p>
+
+          <form class="search-bar" action="explore.html" method="get">
+            <input type="search" name="q" class="search-input" aria-label="Çfarë po kërkon?" placeholder="Çfarë po kërkon?">
+            <select name="city" class="search-select" aria-label="Lokacioni">
+              <option value="">Lokacioni</option>
+              <option value="prishtine">Prishtinë</option>
+              <option value="prizren">Prizren</option>
+              <option value="ferizaj">Ferizaj</option>
+              <option value="lipjan">Lipjan</option>
+              <option value="peje">Pejë</option>
+              <option value="gjakove">Gjakovë</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Kërko</button>
+          </form>
+
+          <p class="hero-note text-muted">&#10003; Biznese të verifikuara në Kosovë &bull; &#10003; Konfirmim i menjëhershëm</p>
+        </div>
+
+        <div class="hero-media">
+          <div class="image-placeholder hero-placeholder" role="img" aria-label="Foto kryesore e një ambienti modern dhe të qetë shërbimesh">
+            Hapësirë për foton kryesore
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Kategoritë kryesore</h2>
+            <p class="text-muted">Zgjidh kategorinë dhe zbulo bizneset e lira pranë teje.</p>
+          </div>
+          <a href="explore.html" class="text-link">Shiko të gjitha &rarr;</a>
+        </div>
+
+        <div class="flex-row">
+          <a href="explore.html" class="category-card card-col-4">
+            <h3>Berberë</h3>
+            <p class="text-muted">Qethje, rregullim mjekre dhe stilim klasik.</p>
+          </a>
+          <a href="explore.html" class="category-card card-col-4">
+            <h3>Sallone bukurie</h3>
+            <p class="text-muted">Trajtime fytyre, flokësh dhe kujdes estetik.</p>
+          </a>
+          <a href="explore.html" class="category-card card-col-4">
+            <h3>Restorante</h3>
+            <p class="text-muted">Rezervo tavolinën tënde për drekë ose darkë.</p>
+          </a>
+          <a href="explore.html" class="category-card card-col-4">
+            <h3>Vetura me qira</h3>
+            <p class="text-muted">Automjete të gatshme për udhëtime ditore e javore.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Përzgjedhja e javës</h2>
+            <p class="text-muted">Shfleto rekomandimet tona kryesore në qytetet e Kosovës.</p>
+          </div>
+          <div class="slider-buttons">
+            <button type="button" class="btn btn-secondary btn-sm" id="slider-prev">&larr; Para</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="slider-next">Tjetra &rarr;</button>
+          </div>
+        </div>
+
+        <article class="slider-slide card">
+          <div class="slide-row">
+            <div class="image-placeholder slide-placeholder" role="img" aria-label="Foto e ambientit të brendshëm të një berberhane moderne në Prishtinë">
+              Foto për sliden 1 — Berberë
+            </div>
+            <div class="slide-content">
+              <span class="badge badge-soft">Berberë • Prishtinë</span>
+              <h3>Terminë të saktë pa pritje te Berberhana Tradita</h3>
+              <p class="text-muted">Zgjidh berberin tënd të preferuar, kontrollo oraret e lira dhe rezervo në pak sekonda.</p>
+              <a href="business.html" class="btn btn-primary">Shiko biznesin</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slider-slide card hidden">
+          <div class="slide-row">
+            <div class="image-placeholder slide-placeholder" role="img" aria-label="Foto e një salloni bukurie me ambient të qetë në Ferizaj">
+              Foto për sliden 2 — Sallone bukurie
+            </div>
+            <div class="slide-content">
+              <span class="badge badge-soft">Sallone bukurie • Ferizaj</span>
+              <h3>Kujdes profesional në Studio Kujdesi Aura</h3>
+              <p class="text-muted">Trajtime fytyre, manikyr dhe stilim flokësh me çmime transparente dhe konfirmim të shpejtë.</p>
+              <a href="explore.html" class="btn btn-primary">Shfleto sallonet</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slider-slide card hidden">
+          <div class="slide-row">
+            <div class="image-placeholder slide-placeholder" role="img" aria-label="Foto e një restoranti bashkëkohor ose veture me qira">
+              Foto për sliden 3 — Restorante dhe Vetura
+            </div>
+            <div class="slide-content">
+              <span class="badge badge-warning">Restorante &amp; Vetura • Prizren e Lipjan</span>
+              <h3>Tavolina për darkë dhe vetura të gatshme për udhëtim</h3>
+              <p class="text-muted">Planifiko darkën në Bistro Qendra ose rezervo veturën te Dardania Auto pa telefonata.</p>
+              <a href="explore.html" class="btn btn-primary">Eksploro të gjitha</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="slider-dots">
+          <button type="button" class="slider-dot active" aria-label="Slide 1"></button>
+          <button type="button" class="slider-dot" aria-label="Slide 2"></button>
+          <button type="button" class="slider-dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Biznese të përzgjedhura</h2>
+            <p class="text-muted">Vende të vlerësuara lart nga klientët në qytetet kryesore të Kosovës.</p>
+          </div>
+        </div>
+
+        <div class="flex-row">
+          <a href="business.html" class="card card-col-4">
+            <div class="image-placeholder card-img-placeholder" role="img" aria-label="Foto e Berberhana Tradita në Prishtinë">Foto: Berberhana Tradita</div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="badge badge-soft">Berberë</span>
+                <span>&#9733; 4.9</span>
+              </div>
+              <h4>Berberhana Tradita</h4>
+              <p class="text-muted">Prishtinë • Qendër</p>
+              <p class="text-muted">Prerje moderne, rregullim mjekre dhe terminë të saktë.</p>
+              <div class="card-footer">
+                <span class="text-muted">Nga 12 €</span>
+                <strong>Rezervo</strong>
+              </div>
+            </div>
+          </a>
+
+          <a href="business.html" class="card card-col-4">
+            <div class="image-placeholder card-img-placeholder" role="img" aria-label="Foto e Studio Kujdesi Aura në Ferizaj">Foto: Studio Kujdesi Aura</div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="badge badge-soft">Sallon bukurie</span>
+                <span>&#9733; 4.8</span>
+              </div>
+              <h4>Studio Kujdesi Aura</h4>
+              <p class="text-muted">Ferizaj • Rr. Dëshmorët</p>
+              <p class="text-muted">Trajtime fytyre, manikyr dhe stilim profesional.</p>
+              <div class="card-footer">
+                <span class="text-muted">Nga 20 €</span>
+                <strong>Rezervo</strong>
+              </div>
+            </div>
+          </a>
+
+          <a href="business.html" class="card card-col-4">
+            <div class="image-placeholder card-img-placeholder" role="img" aria-label="Foto e restorantit Bistro Qendra në Prizren">Foto: Bistro Qendra</div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="badge badge-soft">Restorante</span>
+                <span>&#9733; 4.9</span>
+              </div>
+              <h4>Bistro Qendra</h4>
+              <p class="text-muted">Prizren • Shadërvan</p>
+              <p class="text-muted">Kuzhinë bashkëkohore vendore për dreka dhe darka.</p>
+              <div class="card-footer">
+                <span class="text-muted">Tavolina të lira</span>
+                <strong>Rezervo</strong>
+              </div>
+            </div>
+          </a>
+
+          <a href="business.html" class="card card-col-4">
+            <div class="image-placeholder card-img-placeholder" role="img" aria-label="Foto e veturës nga Dardania Auto në Lipjan">Foto: Dardania Auto</div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="badge badge-soft">Vetura me qira</span>
+                <span>&#9733; 4.7</span>
+              </div>
+              <h4>Dardania Auto</h4>
+              <p class="text-muted">Lipjan • Aeroporti</p>
+              <p class="text-muted">Vetura të mirëmbajtura me marrje të shpejtë.</p>
+              <div class="card-footer">
+                <span class="text-muted">Nga 35 € / ditë</span>
+                <strong>Rezervo</strong>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="si-funksionon" class="section">
+      <div class="container">
+        <div class="card card-pad how-box">
+          <h2>Si funksionon</h2>
+          <p class="text-muted">Tre hapa të thjeshtë për të organizuar kohën tënde pa telefonata dhe pa pritje.</p>
+
+          <div class="flex-row">
+            <div class="card-col-3 flex-col">
+              <span class="step-badge">1</span>
+              <h3>Zgjidh</h3>
+              <p class="text-muted">Shfleto berberë, sallone, restorante apo vetura sipas qytetit dhe vlerësimeve.</p>
+            </div>
+            <div class="card-col-3 flex-col">
+              <span class="step-badge">2</span>
+              <h3>Rezervo</h3>
+              <p class="text-muted">Zgjidh shërbimin, stafin dhe orarin që të përshtatet më së miri.</p>
+            </div>
+            <div class="card-col-3 flex-col">
+              <span class="step-badge">3</span>
+              <h3>Shijo</h3>
+              <p class="text-muted">Paraqitu në terminin tënd pa pritje dhe menaxho rezervimet lehtësisht.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="business-cta">
+          <div class="flex-col">
+            <h2>Ke një biznes? Bëhu pjesë e Radha.</h2>
+            <p>Menaxho terminët, shërbimet dhe klientët e rinj nga një panel i thjeshtë.</p>
+          </div>
+          <a href="register.html" class="btn btn-accent">Regjistro biznesin &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="na-kontakto" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#202820"></rect>
+              <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#D9A66B"></rect>
+              <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#202820"></rect>
+            </svg>
+            <span>radha.</span>
+          </a>
+          <p class="text-muted">Një radhë. Shumë mundësi. Platforma moderne për rezervime dhe termine në Kosovë.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platforma</h4>
+          <a href="index.html">Kryefaqja</a>
+          <a href="explore.html">Eksploro</a>
+          <a href="#si-funksionon">Si funksionon</a>
+          <a href="register.html">Për biznese</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kategoritë</h4>
+          <a href="explore.html">Berberë</a>
+          <a href="explore.html">Sallone bukurie</a>
+          <a href="explore.html">Restorante</a>
+          <a href="explore.html">Vetura me qira</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakti</h4>
+          <a href="mailto:info@radha.xk">info@radha.xk</a>
+          <span class="text-muted">+383 44 123 456</span>
+          <span class="text-muted">Rr. Nëna Terezë, Prishtinë</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 radha. Të gjitha të drejtat e rezervuara.</p>
+        <div class="footer-social">
+          <a href="#na-kontakto">Instagram</a>
+          <a href="#na-kontakto">Facebook</a>
+          <a href="#na-kontakto">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
